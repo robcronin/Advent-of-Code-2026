@@ -1,8 +1,8 @@
-# 🎄 Advent of Code 202x - Typescript 🎄
+# 🎄 Advent of Code 2026 - Typescript 🎄
 
-Attempt at [Advent Of Code 202x](https://adventofcode.com/202x) written in Typescript with the following aims:
+Attempt at [Advent Of Code 2026](https://adventofcode.com/2026) written in Typescript with the following aims:
 
-- ...
+- All handwritten
 
 ---
 
